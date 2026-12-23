@@ -1,5 +1,11 @@
 # Bouquet Reveal Page
 
+| The page on open | The bouquet |
+| --- | --- |
+| ![Tap gate](docs/shots/1-gate.jpg) | ![Bouquet](docs/shots/2-bloom.jpg) |
+
+Phone width, from the running page.
+
 A single page built for a phone screen: a quiet tap gate, then a bouquet of tulips blooms, with pause and restart controls. Everything is in one HTML file, no framework and no build step.
 
 ## Files
@@ -8,6 +14,7 @@ A single page built for a phone screen: a quiet tap gate, then a bouquet of tuli
 | --- | --- |
 | `index.html` | The page: HTML, CSS and JS inline |
 | `lale.mp4` | The bouquet animation, played as a looping video |
+| `poster.jpg` | A frame from the animation, shown until the video starts |
 
 ## Audio
 
